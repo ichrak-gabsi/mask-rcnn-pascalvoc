@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Datasets
+datasets/
+VOCdevkit/
+COCO/
+train2017/
+
+# Model weights and caches
+*.pth
+*.pt
+*.pkl
+.cache/
+checkpoints/
+
+# Generated outputs
+outputs*/
+results/
+predictions/
+masks/
+*_visualization.png
+visualization_ids.txt
+
+# Editor and temporary files
+.vscode/
+*.log
+*.tmp
+.DS_Store
